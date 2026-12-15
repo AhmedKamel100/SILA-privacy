@@ -10,7 +10,7 @@
   @font-face { font-family: Tajawal; src: url(https://ahmedkamel100.github.io/SILA-app/fonts/Tajawal-Regular.ttf); font-weight: 400; font-display: swap; }
   @font-face { font-family: Tajawal; src: url(https://ahmedkamel100.github.io/SILA-app/fonts/Tajawal-Bold.ttf); font-weight: 700; font-display: swap; }
   @font-face { font-family: Amiri; src: url(https://ahmedkamel100.github.io/SILA-app/fonts/Amiri-Regular.ttf); font-display: swap; }
-  :root { --night:#1B2540; --night-deep:#0F1630; --cream:#F6F0E4; --paper:#FFFBF3; --ink:#24283A; --muted:#7C7462; --sage:#5E8366; --sun:#E3A83B; --line:#E4D9C3; }
+  :root { --night:#1B2540; --night-deep:#0F1630; --cream:#F6F0E4; --paper:#FFFBF3; --ink:#24283A; --heading:#1B2540; --short:#E7EEE2; --muted:#7C7462; --sage:#5E8366; --sun:#E3A83B; --line:#E4D9C3; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--cream); color:var(--ink); font:17px/1.8 Tajawal, system-ui, sans-serif; }
   a { color:var(--sage); }
@@ -28,12 +28,16 @@
   nav a:hover { background:rgba(255,255,255,.12); }
   main { max-width:760px; margin:-72px auto 0; padding:0 20px 64px; position:relative; }
   section.lang { background:var(--paper); border:1px solid var(--line); border-radius:28px; padding:16px clamp(22px,5vw,44px) 28px; margin-bottom:28px; box-shadow:0 30px 60px -40px rgba(27,37,64,.35); scroll-margin-top:20px; }
-  h2 { font-family:Amiri, serif; font-weight:400; font-size:34px; line-height:1.3; color:var(--night); margin:18px 0 8px; }
-  h3 { font-size:18px; margin:28px 0 6px; color:var(--night); }
+  h2 { font-family:Amiri, serif; font-weight:400; font-size:34px; line-height:1.3; color:var(--heading); margin:18px 0 8px; }
+  h3 { font-size:18px; margin:28px 0 6px; color:var(--heading); }
   p, li { margin:6px 0; }
   ul { padding-inline-start:22px; margin:6px 0; }
   li::marker { color:var(--sage); }
-  .short { background:#E7EEE2; border-radius:18px; padding:14px 18px; margin:14px 0; }
+  .short { background:var(--short); border-radius:18px; padding:14px 18px; margin:14px 0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --cream:#14130F; --paper:#1E1C17; --ink:#EDE6D8; --heading:#F3ECDD; --muted:#A39A88; --line:#2F2C25; --sage:#9DBB91; --short:#2A3326; }
+    section.lang { box-shadow:0 30px 60px -40px rgba(0,0,0,.8); }
+  }
   footer { background:var(--night-deep); color:rgba(255,255,255,.62); text-align:center; padding:28px 20px; font-size:15px; }
   footer a { color:#fff; text-decoration:none; margin:0 12px; }
 </style>
